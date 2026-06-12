@@ -1,0 +1,60 @@
+# ── OS Files ──────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── Editor / IDE ──────────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.sublime-project
+*.sublime-workspace
+
+# ── Node (if you ever add tooling) ────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+.npm
+
+# ── Build outputs (if tooling added later) ─
+dist/
+build/
+.cache/
+.parcel-cache/
+
+# ── Environment / Secrets ─────────────────
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# ── Logs ──────────────────────────────────
+*.log
+logs/
+
+# ── Temporary files ───────────────────────
+*.tmp
+*.bak
+*.swp
+*~
+
+# ── GitHub Pages deployment artifacts ─────
+.jekyll-cache/
+_site/
+
+# ── Old/draft portfolio versions ──────────
+portfolio_v1.html
+portfolio_v2_draft.html
